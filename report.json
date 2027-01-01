@@ -1,0 +1,952 @@
+{
+  "language": "en",
+  "freeze_utc": "2027-01-01T03:47:12Z",
+  "stats_cutoff_utc": "2027-01-01T03:41:00Z",
+  "source": "forecasts.json",
+  "book_snapshot": {
+    "book": "Bovada",
+    "region": "US excluding restricted states",
+    "url": "https://www.bovada.lv/services/sports/event/v2/events/A/description/basketball/nba",
+    "observed_utc": "2027-01-01T03:45:56Z",
+    "age_seconds": 576,
+    "max_age_seconds": 600,
+    "scope": "Full game including OT. Conditional on action excluding pushes. Public display only. Refresh failed at 03:46:26Z."
+  },
+  "limits": "Empty markets mean probability only. Comparison lines are model scenarios unless priced separately. See specialist-markets.md for rules and uncertainty.",
+  "events": [
+    {
+      "n": 1,
+      "id": "mma:espn:401936038",
+      "event": "Magomed Zaynukov vs Piero Guaylupo",
+      "start": "2027-01-17T01:00:00.000Z",
+      "outcomes": {
+        "Zaynukov": 0.538,
+        "Guaylupo": 0.462
+      },
+      "detail": {
+        "p_zaynukov": 0.538,
+        "p_guaylupo": 0.462,
+        "z_finish": 0.212,
+        "g_finish": 0.322,
+        "decision": 0.466,
+        "z_decision": 0.327,
+        "g_decision": 0.14
+      },
+      "assumption_range_zaynukov": [
+        0.467,
+        0.633
+      ],
+      "validated": "no",
+      "comparison": "Finish by Zaynukov / Guaylupo 21.2% / 32.2%. Decision by same order 32.7% / 14.0%.",
+      "news": "Return from injury and sparse observations widen the Zaynukov range to 46.7–63.3%.",
+      "markets": []
+    },
+    {
+      "n": 2,
+      "id": "hockey:espn:401893042",
+      "event": "Florida Panthers at Nashville Predators",
+      "start": "2027-01-01T19:00:00.000Z",
+      "outcomes": {
+        "Predators": 0.519,
+        "Panthers": 0.481
+      },
+      "rating_interval80_home": [
+        0.48,
+        0.549
+      ],
+      "detail": {
+        "home": "NSH",
+        "away": "FLA",
+        "xg_home_base": 3.19,
+        "xg_away_base": 3.06,
+        "p_home_base": 0.519,
+        "lam_home": 3.17,
+        "lam_away": 3.05,
+        "p_home": 0.519,
+        "p_reg_home": 0.394,
+        "p_ot": 0.247,
+        "p_reg_away": 0.359,
+        "p_home_given_ot": 0.504,
+        "rest_adj_goals": 0.0,
+        "games7": {
+          "NSH": 3,
+          "FLA": 3
+        }
+      },
+      "goalie_start_probabilities": {
+        "Juuse Saros": 0.85,
+        "Justus Annunen": 0.15,
+        "Jacob Markstrom": 0.8,
+        "Akira Schmid": 0.2
+      },
+      "validated": "baseline yes; goalie cue no",
+      "comparison": "60 min H/X/A 39.4% / 24.7% / 35.9%. Full game home −1.5 / over 6.5 25.6% / 49.0%",
+      "news": "Neither Saros nor Markstrom confirmed in the stats review.",
+      "markets": []
+    },
+    {
+      "n": 3,
+      "id": "hockey:espn:401893043",
+      "event": "Boston Bruins at Chicago Blackhawks",
+      "start": "2027-01-01T20:00:00.000Z",
+      "outcomes": {
+        "Blackhawks": 0.447,
+        "Bruins": 0.553
+      },
+      "rating_interval80_home": [
+        0.41,
+        0.479
+      ],
+      "detail": {
+        "home": "CHI",
+        "away": "BOS",
+        "xg_home_base": 2.98,
+        "xg_away_base": 3.19,
+        "p_home_base": 0.468,
+        "lam_home": 2.83,
+        "lam_away": 3.18,
+        "p_home": 0.447,
+        "p_reg_home": 0.324,
+        "p_ot": 0.25,
+        "p_reg_away": 0.426,
+        "p_home_given_ot": 0.489,
+        "rest_adj_goals": 0.0,
+        "games7": {
+          "CHI": 2,
+          "BOS": 3
+        }
+      },
+      "goalie_start_probabilities": {
+        "Drew Commesso": 0.5,
+        "Spencer Knight": 0.5,
+        "Michael DiPietro": 0.9,
+        "Jeremy Swayman": 0.1
+      },
+      "validated": "baseline yes; goalie cue no",
+      "comparison": "60 min H/X/A 32.4% / 25.0% / 42.6%. Full game home −1.5 / over 6.5 19.8% / 45.6%",
+      "news": "Chicago missing Bedard and Byram. Kane’s return uncertain.",
+      "markets": []
+    },
+    {
+      "n": 4,
+      "id": "hockey:espn:401893044",
+      "event": "New Jersey Devils at Anaheim Ducks",
+      "start": "2027-01-01T21:00:00.000Z",
+      "outcomes": {
+        "Ducks": 0.417,
+        "Devils": 0.583
+      },
+      "rating_interval80_home": [
+        0.382,
+        0.456
+      ],
+      "detail": {
+        "home": "ANA",
+        "away": "NJ",
+        "xg_home_base": 2.86,
+        "xg_away_base": 3.35,
+        "p_home_base": 0.428,
+        "lam_home": 2.83,
+        "lam_away": 3.39,
+        "p_home": 0.417,
+        "p_reg_home": 0.3,
+        "p_ot": 0.242,
+        "p_reg_away": 0.458,
+        "p_home_given_ot": 0.483,
+        "rest_adj_goals": 0.0,
+        "games7": {
+          "ANA": 2,
+          "NJ": 3
+        }
+      },
+      "goalie_start_probabilities": {
+        "Laurent Brossoit": 0.98,
+        "Lukas Dostal": 0.02,
+        "Connor Hellebuyck": 0.85,
+        "Jake Allen": 0.15
+      },
+      "validated": "baseline yes; goalie cue no",
+      "comparison": "60 min H/X/A 30.0% / 24.2% / 45.8%. Full game home −1.5 / over 6.5 18.0% / 48.8%",
+      "news": "Brossoit confirmed for Anaheim, Husso out.",
+      "markets": []
+    },
+    {
+      "n": 5,
+      "id": "hockey:espn:401893045",
+      "event": "Philadelphia Flyers at San Jose Sharks",
+      "start": "2027-01-01T21:00:00.000Z",
+      "outcomes": {
+        "Sharks": 0.457,
+        "Flyers": 0.543
+      },
+      "rating_interval80_home": [
+        0.414,
+        0.494
+      ],
+      "detail": {
+        "home": "SJ",
+        "away": "PHI",
+        "xg_home_base": 2.8,
+        "xg_away_base": 3.1,
+        "p_home_base": 0.455,
+        "lam_home": 2.82,
+        "lam_away": 3.11,
+        "p_home": 0.457,
+        "p_reg_home": 0.333,
+        "p_ot": 0.253,
+        "p_reg_away": 0.415,
+        "p_home_given_ot": 0.491,
+        "rest_adj_goals": 0.0,
+        "games7": {
+          "SJ": 3,
+          "PHI": 2
+        }
+      },
+      "goalie_start_probabilities": {
+        "Alex Nedeljkovic": 0.75,
+        "Eric Comrie": 0.25,
+        "Joseph Woll": 0.65,
+        "Dan Vladar": 0.35
+      },
+      "validated": "baseline yes; goalie cue no",
+      "comparison": "60 min H/X/A 33.3% / 25.3% / 41.5%. Full game home −1.5 / over 6.5 20.2% / 44.3%",
+      "news": "Woll versus Vladar still matters for Philadelphia’s defensive projection.",
+      "markets": []
+    },
+    {
+      "n": 6,
+      "id": "hockey:espn:401893046",
+      "event": "Minnesota Wild at Pittsburgh Penguins",
+      "start": "2027-01-01T23:00:00.000Z",
+      "outcomes": {
+        "Penguins": 0.375,
+        "Wild": 0.625
+      },
+      "rating_interval80_home": [
+        0.334,
+        0.405
+      ],
+      "detail": {
+        "home": "PIT",
+        "away": "MIN",
+        "xg_home_base": 2.77,
+        "xg_away_base": 3.35,
+        "p_home_base": 0.414,
+        "lam_home": 2.64,
+        "lam_away": 3.49,
+        "p_home": 0.375,
+        "p_reg_home": 0.263,
+        "p_ot": 0.237,
+        "p_reg_away": 0.5,
+        "p_home_given_ot": 0.473,
+        "rest_adj_goals": -0.09,
+        "games7": {
+          "PIT": 3,
+          "MIN": 2
+        }
+      },
+      "goalie_start_probabilities": {
+        "Sergei Murashov": 0.85,
+        "Arturs Silovs": 0.15,
+        "Jesper Wallstedt": 0.98,
+        "Filip Gustavsson": 0.02
+      },
+      "validated": "baseline yes; goalie cue no",
+      "comparison": "60 min H/X/A 26.3% / 23.7% / 50.0%. Full game home −1.5 / over 6.5 15.0% / 47.1%",
+      "news": "Wallstedt confirmed for Minnesota. Pittsburgh on consecutive days.",
+      "markets": []
+    },
+    {
+      "n": 7,
+      "id": "soccer:espn:401879664",
+      "event": "West Ham United at Bristol City",
+      "start": "2027-01-01T15:00:00.000Z",
+      "outcomes": {
+        "Bristol City": 0.176,
+        "Draw": 0.228,
+        "West Ham United": 0.595
+      },
+      "rating_interval80": {
+        "home": [
+          0.117,
+          0.252
+        ],
+        "draw": [
+          0.193,
+          0.265
+        ],
+        "away": [
+          0.484,
+          0.691
+        ]
+      },
+      "detail": {
+        "lam": [
+          0.95,
+          1.92
+        ],
+        "over2.5": 0.547,
+        "btts": 0.528,
+        "top": [
+          [
+            "1-1",
+            0.109
+          ],
+          [
+            "0-2",
+            0.105
+          ],
+          [
+            "0-1",
+            0.104
+          ],
+          [
+            "1-2",
+            0.099
+          ]
+        ],
+        "tuned": {
+          "half": 120,
+          "k": 3,
+          "shot_weight": 0.5,
+          "conv": [
+            0.319,
+            0.0
+          ],
+          "carry": 0.6
+        }
+      },
+      "validated": "baseline yes; squad and manager cues no",
+      "comparison": "Over 2.5 / both score 54.7% / 52.8%. Away draw-no-bet win given decisive result 77.2%",
+      "news": "Bowen reported out. Bristol City’s coaching change adds uncertainty.",
+      "markets": []
+    },
+    {
+      "n": 8,
+      "id": "basketball:espn:401910235",
+      "event": "San Antonio Spurs at Washington Wizards",
+      "start": "2027-01-01T22:00:00.000Z",
+      "outcomes": {
+        "Wizards": 0.148,
+        "Spurs": 0.852
+      },
+      "rating_interval80_home": [
+        0.101,
+        0.2
+      ],
+      "detail": {
+        "p_home_base": 0.202,
+        "p_home": 0.148,
+        "margin_home_base": -11.6,
+        "avail_adj": -4.2,
+        "rest_adj": 0.9,
+        "margin_home": -14.9,
+        "total": 218.2,
+        "home_pts": 101.6,
+        "away_pts": 116.5,
+        "sd_margin": 14.3
+      },
+      "play_probabilities": {
+        "WSH": {
+          "Anthony Davis": 0,
+          "Draymond Green": 0,
+          "Kristaps Porzingis": 0,
+          "Tristan Vukcevic": 0,
+          "Kyshawn George": 0,
+          "Moses Moody": 0,
+          "Justin Champagnie": 0,
+          "Jamir Watkins": 0,
+          "Will Riley": 0.5,
+          "Alex Sarr": 0.5
+        },
+        "SA": {
+          "De'Aaron Fox": 0,
+          "Keldon Johnson": 0,
+          "Jayden Quaintance": 0,
+          "Victor Wembanyama": 0.75
+        }
+      },
+      "validated": "baseline, availability and back-to-back yes",
+      "comparison": "Home margin -14.9, total 218.2. Home −5.5 cover 7.7%",
+      "news": "Spurs filing missing. Sarr and Riley questionable for Washington.",
+      "markets": []
+    },
+    {
+      "n": 9,
+      "id": "basketball:espn:401910236",
+      "event": "Orlando Magic at Detroit Pistons",
+      "start": "2027-01-02T00:30:00.000Z",
+      "outcomes": {
+        "Pistons": 0.636,
+        "Magic": 0.364
+      },
+      "rating_interval80_home": [
+        0.529,
+        0.752
+      ],
+      "detail": {
+        "p_home_base": 0.593,
+        "p_home": 0.636,
+        "margin_home_base": 3.3,
+        "avail_adj": 0.7,
+        "rest_adj": 0.9,
+        "margin_home": 4.9,
+        "total": 212.3,
+        "home_pts": 108.6,
+        "away_pts": 103.7,
+        "sd_margin": 13.9
+      },
+      "play_probabilities": {
+        "DET": {
+          "Cade Cunningham": 0,
+          "John Collins": 0,
+          "Taurean Prince": 0
+        },
+        "ORL": {
+          "Franz Wagner": 0.15,
+          "Noah Penda": 0,
+          "Jonathan Isaac": 0,
+          "Paolo Banchero": 0.05,
+          "Goga Bitadze": 0,
+          "Izaiyah Nelson": 0
+        }
+      },
+      "validated": "baseline, availability and back-to-back yes",
+      "comparison": "Home margin +4.9, total 212.3. Home −5.5 cover 48.3%",
+      "news": "Orlando filing missing. Detroit lists Cunningham out.",
+      "markets": []
+    },
+    {
+      "n": 10,
+      "id": "basketball:espn:401910237",
+      "event": "LA Clippers at Toronto Raptors",
+      "start": "2027-01-02T00:30:00.000Z",
+      "outcomes": {
+        "Raptors": 0.668,
+        "Clippers": 0.332
+      },
+      "rating_interval80_home": [
+        0.599,
+        0.742
+      ],
+      "detail": {
+        "p_home_base": 0.679,
+        "p_home": 0.668,
+        "margin_home_base": 6.4,
+        "avail_adj": -1.2,
+        "rest_adj": 0.9,
+        "margin_home": 6.1,
+        "total": 222.3,
+        "home_pts": 114.2,
+        "away_pts": 108.1,
+        "sd_margin": 14.0
+      },
+      "play_probabilities": {
+        "TOR": {
+          "Jakob Poeltl": 0.5,
+          "Immanuel Quickley": 0.5,
+          "Scottie Barnes": 0,
+          "Trayce Jackson-Davis": 0,
+          "Kawhi Leonard": 0
+        },
+        "LAC": {
+          "Baba Miller": 0.4,
+          "Bradley Beal": 0,
+          "Jordan Miller": 0,
+          "Darius Garland": 0.5
+        }
+      },
+      "validated": "baseline, availability and back-to-back yes",
+      "comparison": "Home margin +6.1, total 222.3. Home −5.5 cover 51.7%",
+      "news": "Clippers filing missing. Poeltl and Quickley questionable for Toronto.",
+      "markets": []
+    },
+    {
+      "n": 11,
+      "id": "basketball:espn:401910238",
+      "event": "Philadelphia 76ers at Milwaukee Bucks",
+      "start": "2027-01-02T01:00:00.000Z",
+      "outcomes": {
+        "Bucks": 0.211,
+        "76ers": 0.789
+      },
+      "rating_interval80_home": [
+        0.149,
+        0.308
+      ],
+      "detail": {
+        "p_home_base": 0.32,
+        "p_home": 0.211,
+        "margin_home_base": -6.5,
+        "avail_adj": -3.8,
+        "rest_adj": -0.9,
+        "margin_home": -11.1,
+        "total": 228.1,
+        "home_pts": 108.5,
+        "away_pts": 119.6,
+        "sd_margin": 13.9
+      },
+      "play_probabilities": {
+        "MIL": {
+          "Ryan Rollins": 0.3,
+          "Kyle Kuzma": 0.1,
+          "Jaime Jaquez Jr.": 0,
+          "Myles Turner": 0
+        },
+        "PHI": {
+          "Kentavious Caldwell-Pope": 0.5,
+          "VJ Edgecombe": 0.5,
+          "Ariel Hukporti": 0
+        }
+      },
+      "validated": "baseline, availability and back-to-back yes",
+      "comparison": "Home margin -11.1, total 228.1. Home −5.5 cover 11.6%",
+      "news": "Milwaukee filing missing. Edgecombe and Caldwell-Pope questionable.",
+      "markets": [
+        {
+          "ev_given_action": [
+            -0.112375,
+            0.31874999999999987
+          ],
+          "market_id": "555907691",
+          "terms": "Moneyline Philadelphia 76ers  / Milwaukee Bucks",
+          "decimal": [
+            "1.125",
+            "6.250"
+          ],
+          "margin": 0.04888888888888876,
+          "noVig": [
+            0.8474576271186441,
+            0.15254237288135594
+          ],
+          "power": [
+            0.874928936239051,
+            0.12507106376094904
+          ],
+          "k": 1.1343960605608294,
+          "comparison": "78.9% (-5.8 pp) · EV -11.2% / 31.9%"
+        },
+        {
+          "ev_given_action": null,
+          "market_id": "555908122",
+          "terms": "Total Over 224.5 / Under 224.5",
+          "decimal": [
+            "1.909091",
+            "1.909091"
+          ],
+          "margin": 0.047618997732428614,
+          "noVig": [
+            0.5,
+            0.5
+          ],
+          "power": [
+            0.5,
+            0.5
+          ],
+          "k": 1.0719424841908793,
+          "comparison": "Mean 228.1"
+        },
+        {
+          "ev_given_action": [
+            -0.0673685147451889,
+            -0.023540485254810894
+          ],
+          "market_id": "555908111",
+          "terms": "Point Spread Philadelphia 76ers -11.5 / Milwaukee Bucks 11.5",
+          "decimal": [
+            "1.909091",
+            "1.909091"
+          ],
+          "margin": 0.047618997732428614,
+          "noVig": [
+            0.5,
+            0.5
+          ],
+          "power": [
+            0.5,
+            0.5
+          ],
+          "k": 1.0719424841908793,
+          "comparison": "48.9% (-1.1 pp) · EV -6.7% / -2.4%"
+        }
+      ],
+      "book_event": "35392421",
+      "event_modified_utc": "2027-01-01T02:11:14.050000+00:00"
+    },
+    {
+      "n": 12,
+      "id": "basketball:espn:401910239",
+      "event": "Dallas Mavericks at Houston Rockets",
+      "start": "2027-01-02T01:30:00.000Z",
+      "outcomes": {
+        "Rockets": 0.805,
+        "Mavericks": 0.195
+      },
+      "rating_interval80_home": [
+        0.747,
+        0.862
+      ],
+      "detail": {
+        "p_home_base": 0.609,
+        "p_home": 0.805,
+        "margin_home_base": 3.8,
+        "avail_adj": 8.3,
+        "rest_adj": 0.0,
+        "margin_home": 12.1,
+        "total": 227.1,
+        "home_pts": 119.6,
+        "away_pts": 107.5,
+        "sd_margin": 14.1
+      },
+      "play_probabilities": {
+        "HOU": {
+          "Tari Eason": 0.5,
+          "Julian Phillips": 0
+        },
+        "DAL": {
+          "Tobi Lawal": 0,
+          "Cooper Flagg": 0.2,
+          "Caleb Martin": 0.2,
+          "Daniel Gafford": 0.2,
+          "Kyrie Irving": 0,
+          "Dereck Lively II": 0,
+          "P.J. Washington": 0,
+          "Jett Howard": 0
+        }
+      },
+      "validated": "baseline, availability and back-to-back yes",
+      "comparison": "Home margin +12.1, total 227.1. Home −5.5 cover 68.0%",
+      "news": "Flagg, Gafford and Martin doubtful. Availability adds 8.3 points to Houston’s modeled margin.",
+      "markets": [
+        {
+          "ev_given_action": [
+            0.31625000000000014,
+            -0.10555564500000014
+          ],
+          "market_id": "555909852",
+          "terms": "Moneyline Dallas Mavericks  / Houston Rockets",
+          "decimal": [
+            "6.750",
+            "1.111111"
+          ],
+          "margin": 0.04814823814815705,
+          "noVig": [
+            0.14134274404724728,
+            0.8586572559527529
+          ],
+          "power": [
+            0.11324335050138735,
+            0.8867566494986128
+          ],
+          "k": 1.1407005740854972,
+          "comparison": "19.5% (+5.4 pp) · EV 31.6% / -10.6%"
+        },
+        {
+          "ev_given_action": [
+            0.08906803694574944,
+            -0.18212587008585843
+          ],
+          "market_id": "555909591",
+          "terms": "Point Spread Dallas Mavericks 15.0 / Houston Rockets -15.0",
+          "decimal": [
+            "1.870",
+            "1.952381"
+          ],
+          "margin": 0.04695446774742584,
+          "noVig": [
+            0.5107761366540907,
+            0.4892238633459093
+          ],
+          "power": [
+            0.5115401058383193,
+            0.48845989416168084
+          ],
+          "k": 1.070918888060954,
+          "comparison": "58.4% (+7.3 pp), push 2.8% · EV 8.9% / -18.2%"
+        },
+        {
+          "ev_given_action": null,
+          "market_id": "555909094",
+          "terms": "Total Over 221.0 / Under 221.0",
+          "decimal": [
+            "1.909091",
+            "1.909091"
+          ],
+          "margin": 0.047618997732428614,
+          "noVig": [
+            0.5,
+            0.5
+          ],
+          "power": [
+            0.5,
+            0.5
+          ],
+          "k": 1.0719424841908793,
+          "comparison": "Mean 227.1"
+        },
+        {
+          "ev_given_action": null,
+          "market_id": "G-2W-OU.Total Points O/U - Dallas Mavericks.209",
+          "terms": "Total Points - Dallas Mavericks Over 103.0 / Under 103.0",
+          "decimal": [
+            "1.870",
+            "1.870"
+          ],
+          "margin": 0.06951871657753994,
+          "noVig": [
+            0.5,
+            0.5
+          ],
+          "power": [
+            0.5000000000000001,
+            0.5000000000000001
+          ],
+          "k": 1.1073727804193325,
+          "comparison": "Mean 107.5"
+        },
+        {
+          "ev_given_action": null,
+          "market_id": "G-2W-OU.Total Points O/U - Houston Rockets.209",
+          "terms": "Total Points - Houston Rockets Over 118.0 / Under 118.0",
+          "decimal": [
+            "1.870",
+            "1.870"
+          ],
+          "margin": 0.06951871657753994,
+          "noVig": [
+            0.5,
+            0.5
+          ],
+          "power": [
+            0.5000000000000001,
+            0.5000000000000001
+          ],
+          "k": 1.1073727804193325,
+          "comparison": "Mean 119.6"
+        }
+      ],
+      "book_event": "35392240",
+      "event_modified_utc": "2027-01-01T00:04:24.994000+00:00"
+    },
+    {
+      "n": 13,
+      "id": "basketball:espn:401910240",
+      "event": "Boston Celtics at Utah Jazz",
+      "start": "2027-01-02T02:30:00.000Z",
+      "outcomes": {
+        "Jazz": 0.2,
+        "Celtics": 0.8
+      },
+      "rating_interval80_home": [
+        0.15,
+        0.291
+      ],
+      "detail": {
+        "p_home_base": 0.214,
+        "p_home": 0.2,
+        "margin_home_base": -11.0,
+        "avail_adj": -0.8,
+        "rest_adj": 0.0,
+        "margin_home": -11.8,
+        "total": 222.7,
+        "home_pts": 105.4,
+        "away_pts": 117.3,
+        "sd_margin": 14.1
+      },
+      "play_probabilities": {
+        "UTAH": {
+          "Josh Green": 0,
+          "Ace Bailey": 0,
+          "Jaxson Hayes": 0,
+          "Jusuf Nurkic": 0,
+          "Darryn Peterson": 0,
+          "Chucky Hepburn": 0.5,
+          "Harrison Ingram": 0.5
+        },
+        "BOS": {
+          "Mitchell Robinson": 0.5,
+          "Devin Carter": 0.2,
+          "Jayson Tatum": 0.5
+        }
+      },
+      "validated": "baseline, availability and back-to-back yes",
+      "comparison": "Home margin -11.8, total 222.7. Home −5.5 cover 11.0%",
+      "news": "Tatum and Robinson questionable for rest.",
+      "markets": [
+        {
+          "ev_given_action": [
+            0.050000000000000044,
+            -0.28000000000000014
+          ],
+          "market_id": "555909580",
+          "terms": "Moneyline Boston Celtics  / Utah Jazz",
+          "decimal": [
+            "1.3125",
+            "3.600"
+          ],
+          "margin": 0.03968253968253954,
+          "noVig": [
+            0.7328244274809161,
+            0.267175572519084
+          ],
+          "power": [
+            0.7469639076664235,
+            0.2530360923335767
+          ],
+          "k": 1.0728291299762942,
+          "comparison": "80.0% (+6.7 pp) · EV 5.0% / -28.0%"
+        },
+        {
+          "ev_given_action": [
+            0.15903239505723055,
+            -0.2577114205851503
+          ],
+          "market_id": "555909553",
+          "terms": "Point Spread Boston Celtics -7.5 / Utah Jazz 7.5",
+          "decimal": [
+            "1.870",
+            "1.952381"
+          ],
+          "margin": 0.04695446774742584,
+          "noVig": [
+            0.5107761366540907,
+            0.4892238633459093
+          ],
+          "power": [
+            0.5115401058383193,
+            0.48845989416168084
+          ],
+          "k": 1.070918888060954,
+          "comparison": "62.0% (+10.9 pp) · EV 15.9% / -25.8%"
+        },
+        {
+          "ev_given_action": null,
+          "market_id": "555909559",
+          "terms": "Total Over 224.5 / Under 224.5",
+          "decimal": [
+            "1.909091",
+            "1.909091"
+          ],
+          "margin": 0.047618997732428614,
+          "noVig": [
+            0.5,
+            0.5
+          ],
+          "power": [
+            0.5,
+            0.5
+          ],
+          "k": 1.0719424841908793,
+          "comparison": "Mean 222.7"
+        },
+        {
+          "ev_given_action": null,
+          "market_id": "G-2W-OU.Total Points O/U - Boston Celtics.209",
+          "terms": "Total Points - Boston Celtics Over 116.0 / Under 116.0",
+          "decimal": [
+            "1.870",
+            "1.870"
+          ],
+          "margin": 0.06951871657753994,
+          "noVig": [
+            0.5,
+            0.5
+          ],
+          "power": [
+            0.5000000000000001,
+            0.5000000000000001
+          ],
+          "k": 1.1073727804193325,
+          "comparison": "Mean 117.3"
+        },
+        {
+          "ev_given_action": null,
+          "market_id": "G-2W-OU.Total Points O/U - Utah Jazz.209",
+          "terms": "Total Points - Utah Jazz Over 108.5 / Under 108.5",
+          "decimal": [
+            "1.870",
+            "1.870"
+          ],
+          "margin": 0.06951871657753994,
+          "noVig": [
+            0.5,
+            0.5
+          ],
+          "power": [
+            0.5000000000000001,
+            0.5000000000000001
+          ],
+          "k": 1.1073727804193325,
+          "comparison": "Mean 105.4"
+        }
+      ],
+      "book_event": "35393204",
+      "event_modified_utc": "2027-01-01T00:52:19.105000+00:00"
+    },
+    {
+      "n": 14,
+      "id": "soccer:espn:401879182",
+      "event": "Everton at Leeds United",
+      "start": "2027-01-01T20:00:00.000Z",
+      "outcomes": {
+        "Leeds United": 0.447,
+        "Draw": 0.28,
+        "Everton": 0.273
+      },
+      "rating_interval80": {
+        "home": [
+          0.398,
+          0.504
+        ],
+        "draw": [
+          0.263,
+          0.297
+        ],
+        "away": [
+          0.23,
+          0.311
+        ]
+      },
+      "detail": {
+        "lam": [
+          1.41,
+          1.04
+        ],
+        "over2.5": 0.444,
+        "btts": 0.496,
+        "top": [
+          [
+            "1-1",
+            0.133
+          ],
+          [
+            "1-0",
+            0.115
+          ],
+          [
+            "0-0",
+            0.092
+          ],
+          [
+            "2-1",
+            0.089
+          ]
+        ],
+        "tuned": {
+          "half": 300,
+          "k": 3,
+          "shot_weight": 0.8,
+          "conv": [
+            0.328,
+            0.0
+          ],
+          "carry": 0.6
+        }
+      },
+      "validated": "baseline yes; squad and manager cues no",
+      "comparison": "Over 2.5 / both score 44.4% / 49.6%. Away draw-no-bet win given decisive result 37.9%",
+      "news": "Grealish available again. Nørgaard expected out.",
+      "markets": []
+    }
+  ]
+}

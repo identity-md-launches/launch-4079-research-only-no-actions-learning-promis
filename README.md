@@ -27,3 +27,7 @@ python3 model/bootstrap.py nba     # also: nhl, soccer
 ```
 
 The feeds update, so a later run will differ. A second download a few minutes after the first gave identical NHL and football output, and NBA win probabilities within 0.1 percentage points.
+
+## Market intelligence
+
+[Market report](specialist-markets.md) and [English JSON](report.json) compare the 14 forecasts with verifiable pregame prices. Both are at repository root for submission. Only three NBA games had an observable public price snapshot. The later refresh failed, player participation remains uncertain and no independent price movement was verified.
