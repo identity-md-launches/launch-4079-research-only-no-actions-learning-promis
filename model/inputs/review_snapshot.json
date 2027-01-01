@@ -1,0 +1,1187 @@
+{
+ "events": {
+  "1": {
+   "n": 1,
+   "path": "mma/ufc",
+   "espnId": "401936038",
+   "date": "2027-01-17T01:00Z",
+   "status": "STATUS_SCHEDULED",
+   "card": "UFC Fight Night: Rodriguez vs. Garcia",
+   "cardDate": "2027-01-16T22:00Z",
+   "competitors": [
+    {
+     "homeAway": null,
+     "id": "5311034",
+     "name": "Magomed Zaynukov"
+    },
+    {
+     "homeAway": null,
+     "id": "5369736",
+     "name": "Piero Guaylupo"
+    }
+   ],
+   "rounds": 3,
+   "espnUrl": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20270116-20270118"
+  },
+  "2": {
+   "n": 2,
+   "path": "hockey/nhl",
+   "espnId": "401893042",
+   "date": "2027-01-01T19:00Z",
+   "status": "STATUS_SCHEDULED",
+   "competitors": [
+    {
+     "homeAway": "home",
+     "id": "27",
+     "name": "Nashville Predators"
+    },
+    {
+     "homeAway": "away",
+     "id": "26",
+     "name": "Florida Panthers"
+    }
+   ],
+   "espnUrl": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/summary?event=401893042",
+   "dk": {
+    "provider": "DraftKings",
+    "mlHome": 105,
+    "mlAway": -125,
+    "mlDraw": null,
+    "ou": 6.5,
+    "over": 110.0,
+    "under": -130.0,
+    "spread": 1.5,
+    "spHome": -238.0,
+    "spAway": 195.0
+   },
+   "bovada": {
+    "eventId": "35522400",
+    "desc": "Florida Panthers @ Nashville Predators",
+    "link": "/hockey/nhl/florida-panthers-nashville-predators-202701011400",
+    "status": "U",
+    "live": false,
+    "lastModifiedMs": 1798712569654,
+    "markets": [
+     {
+      "id": "556713176",
+      "desc": "Moneyline",
+      "period": "Game",
+      "status": "O",
+      "outcomes": [
+       {
+        "desc": "Florida Panthers",
+        "status": "O",
+        "handicap": null,
+        "decimal": "1.800"
+       },
+       {
+        "desc": "Nashville Predators",
+        "status": "O",
+        "handicap": null,
+        "decimal": "2.050"
+       }
+      ]
+     },
+     {
+      "id": "556713186",
+      "desc": "Puck Line",
+      "period": "Game",
+      "status": "O",
+      "outcomes": [
+       {
+        "desc": "Florida Panthers",
+        "status": "O",
+        "handicap": "-1.5",
+        "decimal": "3.00"
+       },
+       {
+        "desc": "Nashville Predators",
+        "status": "O",
+        "handicap": "1.5",
+        "decimal": "1.416667"
+       }
+      ]
+     },
+     {
+      "id": "556713163",
+      "desc": "Total",
+      "period": "Game",
+      "status": "O",
+      "outcomes": [
+       {
+        "desc": "Over",
+        "status": "O",
+        "handicap": "6.0",
+        "decimal": "1.870"
+       },
+       {
+        "desc": "Under",
+        "status": "O",
+        "handicap": "6.0",
+        "decimal": "1.952381"
+       }
+      ]
+     }
+    ],
+    "observedAt": "2027-01-01T03:49:25Z",
+    "httpAge": 76,
+    "feed": "bov_hockey_nhl.json"
+   }
+  },
+  "3": {
+   "n": 3,
+   "path": "hockey/nhl",
+   "espnId": "401893043",
+   "date": "2027-01-01T20:00Z",
+   "status": "STATUS_SCHEDULED",
+   "competitors": [
+    {
+     "homeAway": "home",
+     "id": "4",
+     "name": "Chicago Blackhawks"
+    },
+    {
+     "homeAway": "away",
+     "id": "1",
+     "name": "Boston Bruins"
+    }
+   ],
+   "espnUrl": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/summary?event=401893043",
+   "dk": {
+    "provider": "DraftKings",
+    "mlHome": 130,
+    "mlAway": -155,
+    "mlDraw": null,
+    "ou": 6.5,
+    "over": 105.0,
+    "under": -125.0,
+    "spread": 1.5,
+    "spHome": -192.0,
+    "spAway": 160.0
+   },
+   "bovada": {
+    "eventId": "35522223",
+    "desc": "Boston Bruins @ Chicago Blackhawks",
+    "link": "/hockey/nhl/boston-bruins-chicago-blackhawks-202701011500",
+    "status": "U",
+    "live": false,
+    "lastModifiedMs": 1798722260590,
+    "markets": [
+     {
+      "id": "556714036",
+      "desc": "Moneyline",
+      "period": "Game",
+      "status": "O",
+      "outcomes": [
+       {
+        "desc": "Boston Bruins",
+        "status": "O",
+        "handicap": null,
+        "decimal": "1.666667"
+       },
+       {
+        "desc": "Chicago Blackhawks",
+        "status": "O",
+        "handicap": null,
+        "decimal": "2.300"
+       }
+      ]
+     },
+     {
+      "id": "556714772",
+      "desc": "Puck Line",
+      "period": "Game",
+      "status": "O",
+      "outcomes": [
+       {
+        "desc": "Boston Bruins",
+        "status": "O",
+        "handicap": "-1.5",
+        "decimal": "2.700"
+       },
+       {
+        "desc": "Chicago Blackhawks",
+        "status": "O",
+        "handicap": "1.5",
+        "decimal": "1.500"
+       }
+      ]
+     },
+     {
+      "id": "556714208",
+      "desc": "Total",
+      "period": "Game",
+      "status": "O",
+      "outcomes": [
+       {
+        "desc": "Over",
+        "status": "O",
+        "handicap": "6.0",
+        "decimal": "1.854701"
+       },
+       {
+        "desc": "Under",
+        "status": "O",
+        "handicap": "6.0",
+        "decimal": "1.970874"
+       }
+      ]
+     }
+    ],
+    "observedAt": "2027-01-01T03:49:25Z",
+    "httpAge": 76,
+    "feed": "bov_hockey_nhl.json"
+   }
+  },
+  "4": {
+   "n": 4,
+   "path": "hockey/nhl",
+   "espnId": "401893044",
+   "date": "2027-01-01T21:00Z",
+   "status": "STATUS_SCHEDULED",
+   "competitors": [
+    {
+     "homeAway": "home",
+     "id": "25",
+     "name": "Anaheim Ducks"
+    },
+    {
+     "homeAway": "away",
+     "id": "11",
+     "name": "New Jersey Devils"
+    }
+   ],
+   "espnUrl": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/summary?event=401893044",
+   "dk": {
+    "provider": "DraftKings",
+    "mlHome": 124,
+    "mlAway": -148,
+    "mlDraw": null,
+    "ou": 6.5,
+    "over": -130.0,
+    "under": 110.0,
+    "spread": 1.5,
+    "spHome": -192.0,
+    "spAway": 160.0
+   },
+   "bovada": {
+    "eventId": "35522405",
+    "desc": "New Jersey Devils @ Anaheim Ducks",
+    "link": "/hockey/nhl/new-jersey-devils-anaheim-ducks-202701011600",
+    "status": "U",
+    "live": false,
+    "lastModifiedMs": 1798713084428,
+    "markets": [
+     {
+      "id": "556714966",
+      "desc": "Moneyline",
+      "period": "Game",
+      "status": "O",
+      "outcomes": [
+       {
+        "desc": "New Jersey Devils",
+        "status": "O",
+        "handicap": null,
+        "decimal": "1.690"
+       },
+       {
+        "desc": "Anaheim Ducks",
+        "status": "O",
+        "handicap": null,
+        "decimal": "2.250"
+       }
+      ]
+     },
+     {
+      "id": "556715229",
+      "desc": "Puck Line",
+      "period": "Game",
+      "status": "O",
+      "outcomes": [
+       {
+        "desc": "New Jersey Devils",
+        "status": "O",
+        "handicap": "-1.5",
+        "decimal": "2.650"
+       },
+       {
+        "desc": "Anaheim Ducks",
+        "status": "O",
+        "handicap": "1.5",
+        "decimal": "1.512821"
+       }
+      ]
+     },
+     {
+      "id": "556715235",
+      "desc": "Total",
+      "period": "Game",
+      "status": "O",
+      "outcomes": [
+       {
+        "desc": "Over",
+        "status": "O",
+        "handicap": "6.5",
+        "decimal": "1.78125"
+       },
+       {
+        "desc": "Under",
+        "status": "O",
+        "handicap": "6.5",
+        "decimal": "2.07"
+       }
+      ]
+     }
+    ],
+    "observedAt": "2027-01-01T03:49:25Z",
+    "httpAge": 76,
+    "feed": "bov_hockey_nhl.json"
+   }
+  },
+  "5": {
+   "n": 5,
+   "path": "hockey/nhl",
+   "espnId": "401893045",
+   "date": "2027-01-01T21:00Z",
+   "status": "STATUS_SCHEDULED",
+   "competitors": [
+    {
+     "homeAway": "home",
+     "id": "18",
+     "name": "San Jose Sharks"
+    },
+    {
+     "homeAway": "away",
+     "id": "15",
+     "name": "Philadelphia Flyers"
+    }
+   ],
+   "espnUrl": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/summary?event=401893045",
+   "dk": {
+    "provider": "DraftKings",
+    "mlHome": -108,
+    "mlAway": -112,
+    "mlDraw": null,
+    "ou": 6.5,
+    "over": 105.0,
+    "under": -125.0,
+    "spread": -1.5,
+    "spHome": 230.0,
+    "spAway": -285.0
+   },
+   "bovada": {
+    "eventId": "35522224",
+    "desc": "Philadelphia Flyers @ San Jose Sharks",
+    "link": "/hockey/nhl/philadelphia-flyers-san-jose-sharks-202701011600",
+    "status": "U",
+    "live": false,
+    "lastModifiedMs": 1798725859836,
+    "markets": [
+     {
+      "id": "556715224",
+      "desc": "Moneyline",
+      "period": "Game",
+      "status": "O",
+      "outcomes": [
+       {
+        "desc": "Philadelphia Flyers",
+        "status": "O",
+        "handicap": null,
+        "decimal": "1.909091"
+       },
+       {
+        "desc": "San Jose Sharks",
+        "status": "O",
+        "handicap": null,
+        "decimal": "1.909091"
+       }
+      ]
+     },
+     {
+      "id": "556714990",
+      "desc": "Puck Line",
+      "period": "Game",
+      "status": "O",
+      "outcomes": [
+       {
+        "desc": "Philadelphia Flyers",
+        "status": "O",
+        "handicap": "-1.5",
+        "decimal": "3.300"
+       },
+       {
+        "desc": "San Jose Sharks",
+        "status": "O",
+        "handicap": "1.5",
+        "decimal": "1.357143"
+       }
+      ]
+     },
+     {
+      "id": "556715240",
+      "desc": "Total",
+      "period": "Game",
+      "status": "O",
+      "outcomes": [
+       {
+        "desc": "Over",
+        "status": "O",
+        "handicap": "6.0",
+        "decimal": "1.833333"
+       },
+       {
+        "desc": "Under",
+        "status": "O",
+        "handicap": "6.0",
+        "decimal": "2.00"
+       }
+      ]
+     }
+    ],
+    "observedAt": "2027-01-01T03:49:25Z",
+    "httpAge": 76,
+    "feed": "bov_hockey_nhl.json"
+   }
+  },
+  "6": {
+   "n": 6,
+   "path": "hockey/nhl",
+   "espnId": "401893046",
+   "date": "2027-01-01T23:00Z",
+   "status": "STATUS_SCHEDULED",
+   "competitors": [
+    {
+     "homeAway": "home",
+     "id": "16",
+     "name": "Pittsburgh Penguins"
+    },
+    {
+     "homeAway": "away",
+     "id": "30",
+     "name": "Minnesota Wild"
+    }
+   ],
+   "espnUrl": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/summary?event=401893046",
+   "dk": {
+    "provider": "DraftKings",
+    "mlHome": 160,
+    "mlAway": -192,
+    "mlDraw": null,
+    "ou": 6.5,
+    "over": -108.0,
+    "under": -112.0,
+    "spread": 1.5,
+    "spHome": -142.0,
+    "spAway": 120.0
+   },
+   "bovada": {
+    "eventId": "35511601",
+    "desc": "Minnesota Wild @ Pittsburgh Penguins",
+    "link": "/hockey/nhl/minnesota-wild-pittsburgh-penguins-202701011800",
+    "status": "U",
+    "live": false,
+    "lastModifiedMs": 1798731106606,
+    "markets": [
+     {
+      "id": "556640638",
+      "desc": "Moneyline",
+      "period": "Game",
+      "status": "O",
+      "outcomes": [
+       {
+        "desc": "Minnesota Wild",
+        "status": "O",
+        "handicap": null,
+        "decimal": "1.505051"
+       },
+       {
+        "desc": "Pittsburgh Penguins",
+        "status": "O",
+        "handicap": null,
+        "decimal": "2.68"
+       }
+      ]
+     },
+     {
+      "id": "556640651",
+      "desc": "Puck Line",
+      "period": "Game",
+      "status": "O",
+      "outcomes": [
+       {
+        "desc": "Minnesota Wild",
+        "status": "O",
+        "handicap": "-1.5",
+        "decimal": "2.300"
+       },
+       {
+        "desc": "Pittsburgh Penguins",
+        "status": "O",
+        "handicap": "1.5",
+        "decimal": "1.666667"
+       }
+      ]
+     },
+     {
+      "id": "556640645",
+      "desc": "Total",
+      "period": "Game",
+      "status": "O",
+      "outcomes": [
+       {
+        "desc": "Over",
+        "status": "O",
+        "handicap": "6.5",
+        "decimal": "1.909091"
+       },
+       {
+        "desc": "Under",
+        "status": "O",
+        "handicap": "6.5",
+        "decimal": "1.909091"
+       }
+      ]
+     }
+    ],
+    "observedAt": "2027-01-01T03:49:25Z",
+    "httpAge": 76,
+    "feed": "bov_hockey_nhl.json"
+   }
+  },
+  "7": {
+   "n": 7,
+   "path": "soccer/eng.2",
+   "espnId": "401879664",
+   "date": "2027-01-01T15:00Z",
+   "status": "STATUS_SCHEDULED",
+   "competitors": [
+    {
+     "homeAway": "home",
+     "id": "333",
+     "name": "Bristol City"
+    },
+    {
+     "homeAway": "away",
+     "id": "371",
+     "name": "West Ham United"
+    }
+   ],
+   "espnUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/summary?event=401879664",
+   "dk": {
+    "provider": "DraftKings",
+    "mlHome": 400,
+    "mlAway": -150,
+    "mlDraw": 310.0,
+    "ou": 2.5,
+    "over": -120.0,
+    "under": -110.0,
+    "spread": 0.5,
+    "spHome": 120.0,
+    "spAway": -165.0
+   },
+   "bovada": {
+    "eventId": "35381195",
+    "desc": "Bristol City vs West Ham United",
+    "link": "/soccer/europe/england/championship/bristol-city-west-ham-united-202701011000",
+    "status": "U",
+    "live": false,
+    "lastModifiedMs": 1798707943295,
+    "markets": [
+     {
+      "id": "555835409",
+      "desc": "Goal Spread",
+      "period": "Regulation Time",
+      "status": "O",
+      "outcomes": [
+       {
+        "desc": "Bristol City",
+        "status": "O",
+        "handicap": "0.5",
+        "decimal": "2.00"
+       },
+       {
+        "desc": "West Ham United",
+        "status": "O",
+        "handicap": "-0.5",
+        "decimal": "1.833333"
+       }
+      ]
+     },
+     {
+      "id": "555835900",
+      "desc": "3-Way Moneyline",
+      "period": "Regulation Time",
+      "status": "O",
+      "outcomes": [
+       {
+        "desc": "Bristol City",
+        "status": "O",
+        "handicap": null,
+        "decimal": "4.800"
+       },
+       {
+        "desc": "West Ham United",
+        "status": "O",
+        "handicap": null,
+        "decimal": "1.657895"
+       },
+       {
+        "desc": "Draw",
+        "status": "O",
+        "handicap": null,
+        "decimal": "3.900"
+       }
+      ]
+     },
+     {
+      "id": "555835901",
+      "desc": "Total",
+      "period": "Regulation Time",
+      "status": "O",
+      "outcomes": [
+       {
+        "desc": "Over",
+        "status": "O",
+        "handicap": "2.5",
+        "decimal": "1.870"
+       },
+       {
+        "desc": "Under",
+        "status": "O",
+        "handicap": "2.5",
+        "decimal": "1.952381"
+       }
+      ]
+     }
+    ],
+    "observedAt": "2027-01-01T03:51:05Z",
+    "httpAge": null,
+    "feed": "bov_soc.json"
+   }
+  },
+  "8": {
+   "n": 8,
+   "path": "basketball/nba",
+   "espnId": "401910235",
+   "date": "2027-01-01T22:00Z",
+   "status": "STATUS_SCHEDULED",
+   "competitors": [
+    {
+     "homeAway": "home",
+     "id": "27",
+     "name": "Washington Wizards"
+    },
+    {
+     "homeAway": "away",
+     "id": "24",
+     "name": "San Antonio Spurs"
+    }
+   ],
+   "espnUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910235"
+  },
+  "9": {
+   "n": 9,
+   "path": "basketball/nba",
+   "espnId": "401910236",
+   "date": "2027-01-02T00:30Z",
+   "status": "STATUS_SCHEDULED",
+   "competitors": [
+    {
+     "homeAway": "home",
+     "id": "8",
+     "name": "Detroit Pistons"
+    },
+    {
+     "homeAway": "away",
+     "id": "19",
+     "name": "Orlando Magic"
+    }
+   ],
+   "espnUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910236",
+   "dk": {
+    "provider": "DraftKings",
+    "mlHome": -260,
+    "mlAway": 214,
+    "mlDraw": null,
+    "ou": 210.5,
+    "over": -110.0,
+    "under": -110.0,
+    "spread": -7.5,
+    "spHome": -105.0,
+    "spAway": -115.0
+   }
+  },
+  "10": {
+   "n": 10,
+   "path": "basketball/nba",
+   "espnId": "401910237",
+   "date": "2027-01-02T00:30Z",
+   "status": "STATUS_SCHEDULED",
+   "competitors": [
+    {
+     "homeAway": "home",
+     "id": "28",
+     "name": "Toronto Raptors"
+    },
+    {
+     "homeAway": "away",
+     "id": "12",
+     "name": "LA Clippers"
+    }
+   ],
+   "espnUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910237",
+   "dk": {
+    "provider": "DraftKings",
+    "mlHome": -336,
+    "mlAway": 270,
+    "mlDraw": null,
+    "ou": 217.5,
+    "over": -114.0,
+    "under": -106.0,
+    "spread": -7.5,
+    "spHome": -114.0,
+    "spAway": -106.0
+   }
+  },
+  "11": {
+   "n": 11,
+   "path": "basketball/nba",
+   "espnId": "401910238",
+   "date": "2027-01-02T01:00Z",
+   "status": "STATUS_SCHEDULED",
+   "competitors": [
+    {
+     "homeAway": "home",
+     "id": "15",
+     "name": "Milwaukee Bucks"
+    },
+    {
+     "homeAway": "away",
+     "id": "20",
+     "name": "Philadelphia 76ers"
+    }
+   ],
+   "espnUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910238",
+   "dk": {
+    "provider": "DraftKings",
+    "mlHome": 446,
+    "mlAway": -610,
+    "mlDraw": null,
+    "ou": 224.5,
+    "over": -110.0,
+    "under": -110.0,
+    "spread": 11.5,
+    "spHome": -109.0,
+    "spAway": -110.0
+   },
+   "bovada": {
+    "eventId": "35392421",
+    "desc": "Philadelphia 76ers @ Milwaukee Bucks",
+    "link": "/basketball/nba/philadelphia-76ers-milwaukee-bucks-202701012000",
+    "status": "U",
+    "live": false,
+    "lastModifiedMs": 1798769474046,
+    "markets": [
+     {
+      "id": "555907691",
+      "desc": "Moneyline",
+      "period": "Game",
+      "status": "O",
+      "outcomes": [
+       {
+        "desc": "Philadelphia 76ers",
+        "status": "O",
+        "handicap": null,
+        "decimal": "1.125"
+       },
+       {
+        "desc": "Milwaukee Bucks",
+        "status": "O",
+        "handicap": null,
+        "decimal": "6.250"
+       }
+      ]
+     },
+     {
+      "id": "555908122",
+      "desc": "Total",
+      "period": "Game",
+      "status": "O",
+      "outcomes": [
+       {
+        "desc": "Over",
+        "status": "O",
+        "handicap": "224.5",
+        "decimal": "1.909091"
+       },
+       {
+        "desc": "Under",
+        "status": "O",
+        "handicap": "224.5",
+        "decimal": "1.909091"
+       }
+      ]
+     },
+     {
+      "id": "555908111",
+      "desc": "Point Spread",
+      "period": "Game",
+      "status": "O",
+      "outcomes": [
+       {
+        "desc": "Philadelphia 76ers",
+        "status": "O",
+        "handicap": "-11.5",
+        "decimal": "1.909091"
+       },
+       {
+        "desc": "Milwaukee Bucks",
+        "status": "O",
+        "handicap": "11.5",
+        "decimal": "1.909091"
+       }
+      ]
+     }
+    ],
+    "observedAt": "2027-01-01T03:49:25Z",
+    "httpAge": 147,
+    "feed": "bov_basketball_nba.json"
+   }
+  },
+  "12": {
+   "n": 12,
+   "path": "basketball/nba",
+   "espnId": "401910239",
+   "date": "2027-01-02T01:30Z",
+   "status": "STATUS_SCHEDULED",
+   "competitors": [
+    {
+     "homeAway": "home",
+     "id": "10",
+     "name": "Houston Rockets"
+    },
+    {
+     "homeAway": "away",
+     "id": "6",
+     "name": "Dallas Mavericks"
+    }
+   ],
+   "espnUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910239",
+   "dk": {
+    "provider": "DraftKings",
+    "mlHome": -1140,
+    "mlAway": 720,
+    "mlDraw": null,
+    "ou": 220.5,
+    "over": -106.0,
+    "under": -114.0,
+    "spread": -15.5,
+    "spHome": -114.0,
+    "spAway": -106.0
+   },
+   "bovada": {
+    "eventId": "35392240",
+    "desc": "Dallas Mavericks @ Houston Rockets",
+    "link": "/basketball/nba/dallas-mavericks-houston-rockets-202701012030",
+    "status": "U",
+    "live": false,
+    "lastModifiedMs": 1798761864992,
+    "markets": [
+     {
+      "id": "555909852",
+      "desc": "Moneyline",
+      "period": "Game",
+      "status": "O",
+      "outcomes": [
+       {
+        "desc": "Dallas Mavericks",
+        "status": "O",
+        "handicap": null,
+        "decimal": "7.00"
+       },
+       {
+        "desc": "Houston Rockets",
+        "status": "O",
+        "handicap": null,
+        "decimal": "1.105263"
+       }
+      ]
+     },
+     {
+      "id": "555909591",
+      "desc": "Point Spread",
+      "period": "Game",
+      "status": "O",
+      "outcomes": [
+       {
+        "desc": "Dallas Mavericks",
+        "status": "O",
+        "handicap": "15.0",
+        "decimal": "1.909091"
+       },
+       {
+        "desc": "Houston Rockets",
+        "status": "O",
+        "handicap": "-15.0",
+        "decimal": "1.909091"
+       }
+      ]
+     },
+     {
+      "id": "555909094",
+      "desc": "Total",
+      "period": "Game",
+      "status": "O",
+      "outcomes": [
+       {
+        "desc": "Over",
+        "status": "O",
+        "handicap": "221.0",
+        "decimal": "1.909091"
+       },
+       {
+        "desc": "Under",
+        "status": "O",
+        "handicap": "221.0",
+        "decimal": "1.909091"
+       }
+      ]
+     }
+    ],
+    "observedAt": "2027-01-01T03:49:25Z",
+    "httpAge": 147,
+    "feed": "bov_basketball_nba.json"
+   }
+  },
+  "13": {
+   "n": 13,
+   "path": "basketball/nba",
+   "espnId": "401910240",
+   "date": "2027-01-02T02:30Z",
+   "status": "STATUS_SCHEDULED",
+   "competitors": [
+    {
+     "homeAway": "home",
+     "id": "26",
+     "name": "Utah Jazz"
+    },
+    {
+     "homeAway": "away",
+     "id": "2",
+     "name": "Boston Celtics"
+    }
+   ],
+   "espnUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910240",
+   "dk": {
+    "provider": "DraftKings",
+    "mlHome": 240,
+    "mlAway": -295,
+    "mlDraw": null,
+    "ou": 223.5,
+    "over": -110.0,
+    "under": -110.0,
+    "spread": 7.5,
+    "spHome": -110.0,
+    "spAway": -110.0
+   },
+   "bovada": {
+    "eventId": "35393204",
+    "desc": "Boston Celtics @ Utah Jazz",
+    "link": "/basketball/nba/boston-celtics-utah-jazz-202701012130",
+    "status": "U",
+    "live": false,
+    "lastModifiedMs": 1798764739099,
+    "markets": [
+     {
+      "id": "555909580",
+      "desc": "Moneyline",
+      "period": "Game",
+      "status": "O",
+      "outcomes": [
+       {
+        "desc": "Boston Celtics",
+        "status": "O",
+        "handicap": null,
+        "decimal": "1.3125"
+       },
+       {
+        "desc": "Utah Jazz",
+        "status": "O",
+        "handicap": null,
+        "decimal": "3.600"
+       }
+      ]
+     },
+     {
+      "id": "555909553",
+      "desc": "Point Spread",
+      "period": "Game",
+      "status": "O",
+      "outcomes": [
+       {
+        "desc": "Boston Celtics",
+        "status": "O",
+        "handicap": "-7.5",
+        "decimal": "1.870"
+       },
+       {
+        "desc": "Utah Jazz",
+        "status": "O",
+        "handicap": "7.5",
+        "decimal": "1.952381"
+       }
+      ]
+     },
+     {
+      "id": "555909559",
+      "desc": "Total",
+      "period": "Game",
+      "status": "O",
+      "outcomes": [
+       {
+        "desc": "Over",
+        "status": "O",
+        "handicap": "224.5",
+        "decimal": "1.909091"
+       },
+       {
+        "desc": "Under",
+        "status": "O",
+        "handicap": "224.5",
+        "decimal": "1.909091"
+       }
+      ]
+     }
+    ],
+    "observedAt": "2027-01-01T03:49:25Z",
+    "httpAge": 147,
+    "feed": "bov_basketball_nba.json"
+   }
+  },
+  "14": {
+   "n": 14,
+   "path": "soccer/eng.1",
+   "espnId": "401879182",
+   "date": "2027-01-01T20:00Z",
+   "status": "STATUS_SCHEDULED",
+   "competitors": [
+    {
+     "homeAway": "home",
+     "id": "357",
+     "name": "Leeds United"
+    },
+    {
+     "homeAway": "away",
+     "id": "368",
+     "name": "Everton"
+    }
+   ],
+   "espnUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879182",
+   "dk": {
+    "provider": "DraftKings",
+    "mlHome": -120,
+    "mlAway": 360,
+    "mlDraw": 255.0,
+    "ou": 2.5,
+    "over": 105.0,
+    "under": -130.0,
+    "spread": -0.5,
+    "spHome": -135.0,
+    "spAway": -105.0
+   },
+   "bovada": {
+    "eventId": "35111610",
+    "desc": "Leeds United vs Everton",
+    "link": "/soccer/europe/england/premier-league/leeds-united-everton-202701011500",
+    "status": "U",
+    "live": false,
+    "lastModifiedMs": 1798707718457,
+    "markets": [
+     {
+      "id": "556072790",
+      "desc": "Goal Spread",
+      "period": "Regulation Time",
+      "status": "O",
+      "outcomes": [
+       {
+        "desc": "Leeds United",
+        "status": "O",
+        "handicap": "-0.5",
+        "decimal": "2.050"
+       },
+       {
+        "desc": "Everton",
+        "status": "O",
+        "handicap": "0.5",
+        "decimal": "1.800"
+       }
+      ]
+     },
+     {
+      "id": "554158664",
+      "desc": "3-Way Moneyline",
+      "period": "Regulation Time",
+      "status": "O",
+      "outcomes": [
+       {
+        "desc": "Leeds United",
+        "status": "O",
+        "handicap": null,
+        "decimal": "1.833333"
+       },
+       {
+        "desc": "Everton",
+        "status": "O",
+        "handicap": null,
+        "decimal": "4.600"
+       },
+       {
+        "desc": "Draw",
+        "status": "O",
+        "handicap": null,
+        "decimal": "3.550"
+       }
+      ]
+     },
+     {
+      "id": "556071251",
+      "desc": "Total",
+      "period": "Regulation Time",
+      "status": "O",
+      "outcomes": [
+       {
+        "desc": "Over",
+        "status": "O",
+        "handicap": "2.5",
+        "decimal": "2.08"
+       },
+       {
+        "desc": "Under",
+        "status": "O",
+        "handicap": "2.5",
+        "decimal": "1.78125"
+       }
+      ]
+     }
+    ],
+    "observedAt": "2027-01-01T03:51:05Z",
+    "httpAge": null,
+    "feed": "bov_soc.json"
+   }
+  }
+ },
+ "espnFetchedAt": "2027-01-01T03:49:25Z",
+ "notes": {
+  "bovadaUfc": "Bovada ufc-mma feed fetched 2027-01-01T03:49:25Z listed 28 events including Rodriguez vs Garcia but not Zaynukov vs Guaylupo",
+  "nbaInjury": "Injury-Report_2026-12-31_10_45PM.pdf returned HTTP 200; 11:00 PM through 12:00 AM ET editions returned HTTP 403 at 03:49:25Z",
+  "dfo": {
+   "fetchedAt": "2027-01-01T03:49:25Z",
+   "2": "Markstrom (unconfirmed) / Saros (unconfirmed)",
+   "3": "DiPietro (unconfirmed) / Knight (unconfirmed)",
+   "4": "Hellebuyck (unconfirmed) / Brossoit (Confirmed, 2026-12-31T19:55Z)",
+   "5": "Woll (unconfirmed) / Nedeljkovic (unconfirmed)",
+   "6": "Wallstedt (Confirmed, 2026-12-31T16:41Z) / Silovs (unconfirmed)"
+  },
+  "bovadaRules": "basketball, hockey and soccer rule pages returned HTTP 200 at 03:50Z; phrases matched: \"43 minutes of play\", \"55 minutes of play\", \"Overtime counts towards wagers on the whole game\", shootout one-goal rule"
+ }
+}
